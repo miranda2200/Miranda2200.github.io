@@ -14,12 +14,12 @@ const navigation = document.querySelector('nav');
 menuToggle.addEventListener('click', () => {
   const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
   menuToggle.setAttribute('aria-expanded', String(!isOpen));
-  menuToggle.setAttribute('aria-label', isOpen ? '開啟選單' : '關閉選單');
+  menuToggle.setAttribute('aria-label', isOpen ? 'Open menu' : 'Close menu');
   navigation.classList.toggle('open', !isOpen);
 });
 
 navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
   menuToggle.setAttribute('aria-expanded', 'false');
-  menuToggle.setAttribute('aria-label', '開啟選單');
+  menuToggle.setAttribute('aria-label', 'Open menu');
   navigation.classList.remove('open');
 }));
