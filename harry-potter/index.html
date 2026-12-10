@@ -1,7 +1,7 @@
-<!DOCTYPE html>
-<!-- saved from url=(0210)file:///C:/Users/%E5%BB%96%E5%8D%83%E8%96%B0/Downloads/TA_Offline/TA_Offline/%E5%AD%B8%E7%94%9F%E8%B3%87%E6%96%99/Conan_Class_Vault/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9/outputs/harry-potter-knowledge-graph.html -->
-<html lang="zh-Hant"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<style id="__________cytoscape_stylesheet">.__________cytoscape_container { position: relative; }</style>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>哈利波特：神秘的魔法石｜電影版互動知識圖 After</title>
 <style>
@@ -30,8 +30,8 @@ h1{font-size:30px;line-height:1.3;letter-spacing:.04em;color:#e7bd76}
 </head>
 <body>
 <header><div><h1>哈利波特：神秘的魔法石</h1><div class="subtitle">哈利波特電影版｜第一集與第二集</div></div><span class="version">After｜第二階段</span></header>
-<main class="shell"><section class="graph-wrap" aria-label="哈利波特知識關係圖"><div id="cy" role="img" aria-label="人物、電影、事件、地點與物品的互動關係圖" class=" __________cytoscape_container" style="-webkit-tap-highlight-color: rgba(0, 0, 0, 0);"><div style="-webkit-tap-highlight-color: rgba(0, 0, 0, 0); position: relative; z-index: 0; overflow: hidden; width: 882px; height: 578px;"><canvas data-id="layer0-selectbox" width="1323" height="867" style="user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); outline-style: none; position: absolute; z-index: 3; width: 882px; height: 578px;"></canvas><canvas data-id="layer1-drag" width="1323" height="867" style="user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); outline-style: none; position: absolute; z-index: 2; width: 882px; height: 578px;"></canvas><canvas data-id="layer2-node" width="1323" height="867" style="user-select: none; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); outline-style: none; position: absolute; z-index: 1; width: 882px; height: 578px;"></canvas></div></div><div class="hint">拖曳節點 · 滾輪縮放 · 點節點查看關係與來源</div></section>
-<aside class="side"><h2>節點類型</h2><div id="filters" class="filters"><label class="filter"><input type="checkbox" checked="" data-type="film"><i class="dot" style="background:#e3c47f"></i>電影</label><label class="filter"><input type="checkbox" checked="" data-type="person"><i class="dot" style="background:#91c49c"></i>人物</label><label class="filter"><input type="checkbox" checked="" data-type="event"><i class="dot" style="background:#d78d7c"></i>事件</label><label class="filter"><input type="checkbox" checked="" data-type="place"><i class="dot" style="background:#8db8d1"></i>地點與物品</label></div><input id="search" class="search" placeholder="搜尋人物、事件、地點或別名…"><div class="row"><button id="fit">重設視角</button><button id="clear">清除選取</button></div><section id="info" class="info" aria-live="polite"><div class="summary">點選一個節點，查看知識庫筆記、關係與來源。</div></section><div class="src"><b>來源</b><br>第一部官方資料：<a href="https://www.warnerbros.com/movies/harry-potter-and-sorcerers-stone" target="_blank" rel="noreferrer">Warner Bros ↗</a><br>第一部情節：<a href="https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)" target="_blank" rel="noreferrer">電影條目 ↗</a><br>第二部情節：<a href="https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)" target="_blank" rel="noreferrer">電影條目 ↗</a><br><span>素材路徑與取得日期詳見對應筆記。</span></div><div class="legend-note">連線標籤說明筆記記載的關係；圖上相鄰不代表因果。</div></aside></main>
+<main class="shell"><section class="graph-wrap" aria-label="哈利波特知識關係圖"><div id="cy" role="img" aria-label="人物、電影、事件、地點與物品的互動關係圖"></div><div class="hint">拖曳節點 · 滾輪縮放 · 點節點查看關係與來源</div></section>
+<aside class="side"><h2>節點類型</h2><div id="filters" class="filters"></div><input id="search" class="search" placeholder="搜尋人物、事件、地點或別名…"><div class="row"><button id="fit">重設視角</button><button id="clear">清除選取</button></div><section id="info" class="info" aria-live="polite"><div class="summary">點選節點查看知識庫筆記與關係。</div></section><div class="src"><b>來源</b><br>第一部官方資料：<a href="https://www.warnerbros.com/movies/harry-potter-and-sorcerers-stone" target="_blank" rel="noreferrer">Warner Bros ↗</a><br>第一部情節：<a href="https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)" target="_blank" rel="noreferrer">電影條目 ↗</a><br>第二部情節：<a href="https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)" target="_blank" rel="noreferrer">電影條目 ↗</a><br><span>素材路徑與取得日期詳見對應筆記。</span></div><div class="legend-note">連線標籤說明筆記記載的關係；圖上相鄰不代表因果。</div></aside></main>
 <script>
 /**
  * Copyright (c) 2016-2025, The Cytoscape Consortium.
@@ -110,6 +110,5 @@ const filters=document.querySelector('#filters');for(const [type,item] of Object
 document.querySelector('#search').addEventListener('input',e=>{const q=e.target.value.trim().toLocaleLowerCase();cy.nodes().forEach(n=>{const m=!q||(n.data('label')+' '+n.data('summary')+' '+(n.data('aliases')||'')).toLocaleLowerCase().includes(q);n.style('display',m?'element':'none')});cy.edges().forEach(edge=>edge.style('display',edge.connectedNodes().every(n=>n.style('display')!=='none')?'element':'none'))});
 document.querySelector('#fit').onclick=()=>cy.fit(undefined,38);document.querySelector('#clear').onclick=()=>show(null);
 </script>
-
-
-</body></html>
+</body>
+</html>
